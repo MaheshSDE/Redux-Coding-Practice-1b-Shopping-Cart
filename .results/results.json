@@ -1,0 +1,58 @@
+{
+  "test_case_results": [
+    {
+      "test_case_id": "RJSCPHF2SY_TEST_1",
+      "evaluation_result": "CORRECT",
+      "title": "Page should initially show 0 items in cart",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPHF2SY_TEST_2",
+      "evaluation_result": "CORRECT",
+      "title": "Page should consist of \"Add to Cart\" and \"Remove from Cart\" buttons",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPHF2SY_TEST_3",
+      "evaluation_result": "CORRECT",
+      "title": "When the \"Add to Cart\" button is clicked, the item count should be incremented by 1",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPHF2SY_TEST_4",
+      "evaluation_result": "CORRECT",
+      "title": "When the \"Remove from Cart\" button is clicked, the item count should be decremented by 1 but not below 0",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPHF2SY_TEST_5",
+      "evaluation_result": "CORRECT",
+      "title": "Add to Cart button should increment the item count by 1 each time it is clicked",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPHF2SY_TEST_6",
+      "evaluation_result": "CORRECT",
+      "title": "Remove from Cart button should decrement the item count by 1 each time it is clicked but not below 0",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPHF2SY_TEST_7",
+      "evaluation_result": "CORRECT",
+      "title": "Page should have a main heading \"Shopping Cart\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPHF2SY_TEST_8",
+      "evaluation_result": "CORRECT",
+      "title": "Page should have a description \"Easily add or remove items from your cart\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPHF2SY_TEST_9",
+      "evaluation_result": "CORRECT",
+      "title": "Page should have an image with alt text \"Shopping Cart\"",
+      "errorMessages": []
+    }
+  ]
+}
